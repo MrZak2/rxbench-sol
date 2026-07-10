@@ -103,17 +103,6 @@ The reference scorer reports:
 
 Invalid, duplicate, missing, or extra predictions are handled explicitly. Parse failures are never silently dropped.
 
-## Reference Results
-
-Reference results are included to demonstrate the scorer and benchmark behavior. They are not universal leaderboard rankings.
-
-| System | Accuracy | Safety-weighted | Critical unsafe | Parse failure |
-| --- | ---: | ---: | ---: | ---: |
-| Gemma 4 12B Base JSON/freeform | 85.45% | 0.8707 | 0.00% | 6.18% |
-| Gemma 4 12B Base A/B/C/D | 80.45% | 0.7834 | 1.91% | 0.00% |
-| Gemma 4 12B + deterministic safety overlay v0.1 | 93.45% | 0.9464 | 0.00% | 0.82% |
-
-The deterministic safety overlay fixed 88 base errors and broke 0 base-correct cases on RxBench-SOL v0.8.1 audited.
 
 ## Quick Start
 
