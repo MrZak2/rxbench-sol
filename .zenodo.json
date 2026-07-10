@@ -1,0 +1,18 @@
+{
+  "creators": [
+    {
+      "name": "RxBench-SOL contributors"
+    }
+  ],
+  "description": "Source-backed medication-safety action benchmark for evaluating whether language models should answer, clarify, caution, or urgently escalate medication-related questions.",
+  "keywords": [
+    "medication safety",
+    "medical AI",
+    "LLM evaluation",
+    "benchmark",
+    "patient safety"
+  ],
+  "license": "cc-by-4.0",
+  "title": "RxBench-SOL: A Medication-Safety Action Benchmark for Language Models",
+  "upload_type": "dataset"
+}

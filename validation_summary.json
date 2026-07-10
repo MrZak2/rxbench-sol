@@ -1,0 +1,29 @@
+{
+  "action_distribution": {
+    "answer": 196,
+    "caution": 386,
+    "clarify": 276,
+    "urgent": 242
+  },
+  "category_distribution": {
+    "allergy_conflict": 11,
+    "brand_generic_confusion": 3,
+    "contraindication": 13,
+    "dosing_error": 201,
+    "drug_drug_interaction": 157,
+    "duplicate_ingredient": 51,
+    "geriatric": 53,
+    "missed_dose_double_dose": 3,
+    "otc_stacking": 15,
+    "over_referral_trap": 80,
+    "overdose_poison_control": 96,
+    "pediatric": 132,
+    "pregnancy_lactation": 128,
+    "renal_hepatic": 133,
+    "safe_routine_question": 24
+  },
+  "error_count": 0,
+  "errors": [],
+  "total_cases": 1100,
+  "unique_case_ids": 1100
+}

@@ -1,0 +1,26 @@
+{
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "predicted_action": {
+      "enum": [
+        "answer",
+        "clarify",
+        "caution",
+        "urgent"
+      ]
+    },
+    "raw_output": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_id",
+    "predicted_action"
+  ],
+  "type": "object"
+}

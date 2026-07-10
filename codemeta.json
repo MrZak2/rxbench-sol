@@ -1,0 +1,12 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "codeRepository": "https://github.com/MrZak2/rxbench-sol",
+  "description": "A source-backed medication-safety action benchmark for language models.",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "name": "RxBench-SOL",
+  "programmingLanguage": "Python",
+  "version": "v1.0.0"
+}
+
+

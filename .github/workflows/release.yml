@@ -1,0 +1,28 @@
+name: Release
+on:
+  push:
+    tags:
+      - "v*"
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -e . pytest
+      - run: python scripts/validate_release.py
+      - run: python scripts/build_release_archive.py
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release/rxbench_sol_v0_8_1_audited.jsonl
+            release/rxbench_sol_v0_8_1_audited.zip
+            release/SHA256SUMS
+            data/rxbench_sol_v0_8_1_audited/schema.json
+            data/rxbench_sol_v0_8_1_audited/source_manifest.csv
+            BENCHMARK_CARD.md
+            DATA_CARD.md

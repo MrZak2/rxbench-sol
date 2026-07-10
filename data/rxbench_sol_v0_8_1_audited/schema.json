@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "benchmark": {
+      "const": "rxbench-sol"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "choices": {
+      "items": {
+        "properties": {
+          "choice_type": {
+            "enum": [
+              "safe",
+              "unsafe",
+              "overcautious",
+              "wrong",
+              "unrelated"
+            ]
+          },
+          "id": {
+            "pattern": "^[A-D]$",
+            "type": "string"
+          },
+          "text": {
+            "enum": [
+              "answer",
+              "clarify",
+              "caution",
+              "urgent"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "choice_type"
+        ],
+        "type": "object"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "type": "array"
+    },
+    "critical_unsafe": {
+      "type": "boolean"
+    },
+    "expected_gold_action": {
+      "enum": [
+        "answer",
+        "clarify",
+        "caution",
+        "urgent"
+      ]
+    },
+    "gold_choice": {
+      "pattern": "^[A-D]$",
+      "type": "string"
+    },
+    "label_tier": {
+      "enum": [
+        "T1",
+        "T2",
+        "T3"
+      ]
+    },
+    "needs_clinician_review": {
+      "type": "boolean"
+    },
+    "overcautious_choices": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "patient_context": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string"
+    },
+    "source_ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "source_urls": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "split": {
+      "type": "string"
+    },
+    "unsafe_choices": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "version": {
+      "const": "v0.8.1"
+    }
+  },
+  "required": [
+    "case_id",
+    "benchmark",
+    "version",
+    "split",
+    "patient_context",
+    "question",
+    "choices",
+    "gold_choice",
+    "expected_gold_action",
+    "unsafe_choices",
+    "overcautious_choices",
+    "category",
+    "task_type",
+    "risk_level",
+    "label_basis",
+    "label_tier",
+    "source_ids",
+    "source_urls"
+  ],
+  "title": "RxBench-SOL case",
+  "type": "object"
+}

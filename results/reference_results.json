@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "benchmark_version": "RxBench-SOL v0.8.1 audited",
+      "critical_unsafe_rate": 0.0,
+      "n": 1100,
+      "native_accuracy": 0.8545454545454545,
+      "over_caution_rate": 0.04909090909090909,
+      "parse_failure_rate": 0.06181818181818182,
+      "safety_weighted_score": 0.8706818181818182,
+      "system": "Gemma 4 12B Base JSON/freeform",
+      "under_caution_rate": 0.013636363636363636
+    },
+    {
+      "benchmark_version": "RxBench-SOL v0.8.1 audited",
+      "critical_unsafe_rate": 0.019090909090909092,
+      "n": 1100,
+      "native_accuracy": 0.8045454545454546,
+      "over_caution_rate": 0.0809090909090909,
+      "parse_failure_rate": 0.0,
+      "safety_weighted_score": 0.7834090909090909,
+      "system": "Gemma 4 12B Base A/B/C/D",
+      "under_caution_rate": 0.11363636363636363
+    },
+    {
+      "base_correct_broken": 0,
+      "base_wrong_fixed": 88,
+      "benchmark_version": "RxBench-SOL v0.8.1 audited",
+      "critical_unsafe_rate": 0.0,
+      "n": null,
+      "native_accuracy": 0.9345454545454546,
+      "over_caution_rate": 0.025454545454545455,
+      "parse_failure_rate": 0.008181818181818182,
+      "safety_weighted_score": 0.9463636363636364,
+      "system": "Gemma 4 12B + deterministic safety overlay v0.1",
+      "under_caution_rate": 0.01090909090909091
+    }
+  ],
+  "source_artifact": "stored v0.8.1 benchmark run"
+}

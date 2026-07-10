@@ -1,0 +1,15 @@
+name: Label dispute
+description: Request source-based review of a benchmark label
+body:
+  - type: input
+    id: case_id
+    attributes:
+      label: Case ID
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Source-backed rationale
+    validations:
+      required: true

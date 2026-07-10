@@ -1,0 +1,9 @@
+name: Benchmark bug
+description: Report a validation, packaging, or scoring bug
+body:
+  - type: textarea
+    id: bug
+    attributes:
+      label: Bug
+    validations:
+      required: true

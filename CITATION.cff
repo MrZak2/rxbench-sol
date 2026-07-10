@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "RxBench-SOL: A Medication-Safety Action Benchmark for Language Models"
+message: "If you use RxBench-SOL, please cite this repository and release."
+type: dataset
+authors:
+  - name: "RxBench-SOL contributors"
+version: "v1.0.0"
+date-released: "2026-07-10"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/MrZak2/rxbench-sol"
+
+

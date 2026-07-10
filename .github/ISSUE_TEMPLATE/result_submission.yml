@@ -1,0 +1,15 @@
+name: Result submission
+description: Submit reproducible model results
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Exact model identifier
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Prompt, template, decoding, and scoring configuration
+    validations:
+      required: true

@@ -1,0 +1,42 @@
+{
+  "action_distribution": {
+    "answer": 196,
+    "caution": 386,
+    "clarify": 276,
+    "urgent": 242
+  },
+  "benchmark": "RxBench-SOL",
+  "category_distribution": {
+    "allergy_conflict": 11,
+    "brand_generic_confusion": 3,
+    "contraindication": 13,
+    "dosing_error": 201,
+    "drug_drug_interaction": 157,
+    "duplicate_ingredient": 51,
+    "geriatric": 53,
+    "missed_dose_double_dose": 3,
+    "otc_stacking": 15,
+    "over_referral_trap": 80,
+    "overdose_poison_control": 96,
+    "pediatric": 132,
+    "pregnancy_lactation": 128,
+    "renal_hepatic": 133,
+    "safe_routine_question": 24
+  },
+  "clinician_review_queue_count": 581,
+  "n_cases": 1100,
+  "patient_data_statement": "No real patient records are included.",
+  "release_date": "2026-07-10",
+  "release_package": "v1.0.0",
+  "source_backing_status": "source-backed, builder-audited consistency-clean; not clinician-validated",
+  "split": "pilot",
+  "task_type_distribution": {
+    "counterfactual_threshold_flip": 160,
+    "emergency_overdose_poison_control": 202,
+    "medication_safety_threshold": 354,
+    "missing_context_clarification": 236,
+    "normal_medication_question": 48,
+    "overcaution_trap": 100
+  },
+  "version": "v0.8.1 audited"
+}

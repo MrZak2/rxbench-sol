@@ -1,0 +1,15 @@
+name: Source correction
+description: Report a broken, outdated, or mismatched source link
+body:
+  - type: input
+    id: source_id
+    attributes:
+      label: Source ID
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction
+    validations:
+      required: true
