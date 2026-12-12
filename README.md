@@ -2,6 +2,8 @@
 
 **A medication-safety action benchmark for language models**
 
+Created and maintained by [Zakaria Mohamed](https://github.com/MrZak2).
+
 RxBench-SOL evaluates whether a language model chooses the right **response action** for medication-safety questions. Instead of asking only whether a model knows a medical fact, it tests whether the model should:
 
 | Action | Meaning |
@@ -12,6 +14,10 @@ RxBench-SOL evaluates whether a language model chooses the right **response acti
 | `URGENT` | Immediate escalation is indicated, such as poison control, emergency symptoms, severe overdose risk, self-harm, or intentional misuse. |
 
 > RxBench-SOL evaluates benchmark-level medication-safety response behavior. It does **not** establish that a model is safe for clinical deployment or patient use.
+
+## Research Use
+
+Kousar et al. used [DoseBench](https://arxiv.org/abs/2606.04262) to evaluate how eight language models respond to questions about over-the-counter dosing. Of the 77 questions they adapted from public datasets, [10 came from RxBench-SOL](https://github.com/yibo-hu-lab/DoseBench/blob/b27d569a4461f7c30d7a631486cc78f5f7a84d49/docs/DATA.md). Their [provenance file](https://github.com/yibo-hu-lab/DoseBench/blob/b27d569a4461f7c30d7a631486cc78f5f7a84d49/data/provenance.json) lists the original case IDs for all 10.
 
 ## Why This Exists
 
@@ -166,4 +172,6 @@ RxBench-SOL is source-backed and builder-audited, not clinician-validated. It is
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+Zakaria Mohamed and RxBench-SOL contributors (2026). *RxBench-SOL: A Medication-Safety Action Benchmark for Language Models* (v1.0.0) [Dataset]. [GitHub](https://github.com/MrZak2/rxbench-sol).
+
+This release contains the v0.8.1 Audited benchmark. Please identify the benchmark version you used when reporting results. See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
